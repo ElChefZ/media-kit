@@ -1,0 +1,9 @@
+_inbox/
+_tools/jobs/
+*.pass1.png
+pass1-*
+Desktop.ini
+desktop.ini
+Thumbs.db
+PUBLICAR.bat
+_tools/
