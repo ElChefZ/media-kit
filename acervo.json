@@ -414,14 +414,13 @@
    "captured": "20261211",
    "width": 2040,
    "height": 100,
-   "bytes": 169752,
+   "bytes": 166694,
    "redacted": false,
    "status": "active",
    "path": "cleanwinvista/cleanwinvista-dock-closeup-en-20261211.png",
    "url": "https://raw.githubusercontent.com/ElChefZ/media-kit/main/cleanwinvista/cleanwinvista-dock-closeup-en-20261211.png",
    "alt": "CleanWinVista, a free open-source macOS-style floating dock for Windows 11. Close-up of the glass dock: quick actions, CPU, GPU, RAM and disk meters, network speed, pinned apps, weather, volume and clock.",
-   "buffer_asset_id": null,
-   "note": "keyboard-layout indicator reads PT (system input, not app language)"
+   "buffer_asset_id": null
   },
   {
    "id": "miniwin-control-panel-en-20261211",
