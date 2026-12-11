@@ -9,6 +9,7 @@ Every image shows the app in **English**, and any personal data (PC name, IP add
 | CleanWinVista | macOS-style floating dock for Windows 11 | [CleanPano/CleanWinVista](https://github.com/CleanPano/CleanWinVista) |
 | MiniWin | Tiling window manager for Windows 10/11 | [ElChefZ/MiniWin](https://github.com/ElChefZ/MiniWin) |
 | PassSecure (beta) | Password-protect Windows folders | [ElChefZ/PassSecure](https://github.com/ElChefZ/PassSecure) |
+| PrunkiE | Desktop chat app for many AI providers and local models | [ElChefZ/PrunkiE](https://github.com/ElChefZ/PrunkiE) |
 
 ## Index
 
@@ -17,6 +18,6 @@ Raw URL of each file: `https://raw.githubusercontent.com/ElChefZ/media-kit/main/
 
 ## Folders
 
-`cleanpano/` · `cleanwinvista/` · `miniwin/` · `passsecure/` — file names follow `<app>-<screen>-<theme>-en-<YYYYMMDD>.<ext>`.
+`cleanpano/` · `cleanwinvista/` · `miniwin/` · `passsecure/` · `prunkie/` — file names follow `<app>-<screen>-<theme>-en-<YYYYMMDD>.<ext>`.
 
 Feel free to use these images when writing about the apps. Each app keeps its own license in its repo.
