@@ -418,11 +418,12 @@
    "height": 100,
    "bytes": 166694,
    "redacted": false,
-   "status": "active",
+   "status": "retired",
    "path": "cleanwinvista/cleanwinvista-dock-closeup-en-20261211.png",
    "url": "https://raw.githubusercontent.com/ElChefZ/media-kit/main/cleanwinvista/cleanwinvista-dock-closeup-en-20261211.png",
    "alt": "CleanWinVista, a free open-source macOS-style floating dock for Windows 11. Close-up of the glass dock: quick actions, CPU, GPU, RAM and disk meters, network speed, pinned apps, weather, volume and clock.",
-   "buffer_asset_id": null
+   "buffer_asset_id": null,
+   "note": "superseded by v2 (neutral background)"
   },
   {
    "id": "miniwin-control-panel-en-20261211",
@@ -529,6 +530,58 @@
    "path": "miniwin/miniwin-tiled-browsers-en-20261211.png",
    "url": "https://raw.githubusercontent.com/ElChefZ/media-kit/main/miniwin/miniwin-tiled-browsers-en-20261211.png",
    "alt": "MiniWin, a free open-source tiling window manager for Windows 10/11. Two browser windows tiled side by side, each taking exactly half of the screen with no overlap.",
+   "buffer_asset_id": null
+  },
+  {
+   "id": "cleanwinvista-desktop-dock-v2-en-20261211",
+   "app": "CleanWinVista",
+   "repo": "https://github.com/CleanPano/CleanWinVista",
+   "hashtag": "#CleanWinVista",
+   "type": "image",
+   "part": "desktop",
+   "tags": [
+    "dock",
+    "desktop",
+    "widgets"
+   ],
+   "lang": "en",
+   "app_version": "1.0.x",
+   "source": "user-screenshot",
+   "captured": "20261211",
+   "width": 2560,
+   "height": 1440,
+   "bytes": 1116690,
+   "redacted": false,
+   "status": "active",
+   "path": "cleanwinvista/cleanwinvista-desktop-dock-v2-en-20261211.png",
+   "url": "https://raw.githubusercontent.com/ElChefZ/media-kit/main/cleanwinvista/cleanwinvista-desktop-dock-v2-en-20261211.png",
+   "alt": "CleanWinVista, a free open-source macOS-style floating dock for Windows 11. Windows 11 desktop with an abstract wallpaper and the glass dock at the bottom: quick actions, CPU, GPU, RAM and disk meters, pinned apps, weather and clock.",
+   "buffer_asset_id": null
+  },
+  {
+   "id": "cleanwinvista-dock-closeup-v2-en-20261211",
+   "app": "CleanWinVista",
+   "repo": "https://github.com/CleanPano/CleanWinVista",
+   "hashtag": "#CleanWinVista",
+   "type": "image",
+   "part": "dock",
+   "tags": [
+    "dock",
+    "widgets",
+    "closeup"
+   ],
+   "lang": "en",
+   "app_version": "1.0.x",
+   "source": "user-screenshot",
+   "captured": "20261211",
+   "width": 2020,
+   "height": 90,
+   "bytes": 128262,
+   "redacted": false,
+   "status": "active",
+   "path": "cleanwinvista/cleanwinvista-dock-closeup-v2-en-20261211.png",
+   "url": "https://raw.githubusercontent.com/ElChefZ/media-kit/main/cleanwinvista/cleanwinvista-dock-closeup-v2-en-20261211.png",
+   "alt": "CleanWinVista, a free open-source macOS-style floating dock for Windows 11. Close-up of the glass dock: quick actions, CPU, GPU, RAM and disk meters, network speed, pinned apps, weather, volume and clock.",
    "buffer_asset_id": null
   }
  ]
