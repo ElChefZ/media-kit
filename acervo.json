@@ -473,6 +473,33 @@
    "url": "https://raw.githubusercontent.com/ElChefZ/media-kit/main/passsecure/passsecure-choose-folder-en-20261211.png",
    "alt": "PassSecure, a free open-source app (beta) that locks Windows folders with a password. Start screen: choose the folder to protect, then create a password of at least 18 characters and confirm it.",
    "buffer_asset_id": null
+  },
+  {
+   "id": "cleanwinvista-settings-dock-en-20261211",
+   "app": "CleanWinVista",
+   "repo": "https://github.com/CleanPano/CleanWinVista",
+   "hashtag": "#CleanWinVista",
+   "type": "image",
+   "part": "settings",
+   "tags": [
+    "settings",
+    "customization",
+    "dock",
+    "desktop"
+   ],
+   "lang": "en",
+   "app_version": "1.0.x",
+   "source": "capture",
+   "captured": "20261211",
+   "width": 2548,
+   "height": 1428,
+   "bytes": 864664,
+   "redacted": false,
+   "status": "active",
+   "path": "cleanwinvista/cleanwinvista-settings-dock-en-20261211.png",
+   "url": "https://raw.githubusercontent.com/ElChefZ/media-kit/main/cleanwinvista/cleanwinvista-settings-dock-en-20261211.png",
+   "alt": "CleanWinVista, a free open-source macOS-style floating dock for Windows 11. Settings window with language, dock mode, screen position and glass options, and the glass dock at the bottom of the desktop.",
+   "buffer_asset_id": null
   }
  ]
 }
