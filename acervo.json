@@ -210,11 +210,12 @@
    "height": 719,
    "bytes": 91075,
    "redacted": false,
-   "status": "active",
+   "status": "retired",
    "path": "cleanwinvista/cleanwinvista-desktop-dock-en-20261122.jpg",
    "url": "https://raw.githubusercontent.com/ElChefZ/media-kit/main/cleanwinvista/cleanwinvista-desktop-dock-en-20261122.jpg",
    "alt": "CleanWinVista, a free open-source macOS-style floating dock for Windows 11. Windows 11 desktop with a mountain wallpaper and the floating glass dock centered at the bottom.",
-   "buffer_asset_id": null
+   "buffer_asset_id": null,
+   "note": "keyboard-layout indicator in Portuguese (PT/POR)"
   },
   {
    "id": "cleanwinvista-dock-closeup-en-20261122",
@@ -236,11 +237,12 @@
    "height": 132,
    "bytes": 51596,
    "redacted": false,
-   "status": "active",
+   "status": "retired",
    "path": "cleanwinvista/cleanwinvista-dock-closeup-en-20261122.png",
    "url": "https://raw.githubusercontent.com/ElChefZ/media-kit/main/cleanwinvista/cleanwinvista-dock-closeup-en-20261122.png",
    "alt": "CleanWinVista, a free open-source macOS-style floating dock for Windows 11. Close-up of the dock: pinned apps, CPU, RAM and network meters, quick actions, weather and clock.",
-   "buffer_asset_id": null
+   "buffer_asset_id": null,
+   "note": "keyboard-layout indicator in Portuguese (PT/POR)"
   },
   {
    "id": "cleanwinvista-social-card-en-20261123",
