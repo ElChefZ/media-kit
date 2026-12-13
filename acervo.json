@@ -744,6 +744,62 @@
       "url": "https://raw.githubusercontent.com/ElChefZ/media-kit/main/cleanpano/cleanpano-tour-dark-en-20261213.mp4",
       "alt": "CleanPano, a free open-source PC cleaner and optimizer for Windows. Short screen recording touring the Home screen with the PC health score, then the Cleanup, Performance and Drivers tabs.",
       "buffer_asset_id": null
+    },
+    {
+      "id": "cleanwinvista-dock-tour-en-20261213",
+      "app": "CleanWinVista",
+      "repo": "https://github.com/CleanPano/CleanWinVista",
+      "hashtag": "#CleanWinVista",
+      "type": "video",
+      "part": "dock",
+      "tags": [
+        "video",
+        "dock",
+        "desktop",
+        "calendar"
+      ],
+      "lang": "en",
+      "app_version": "1.0.x",
+      "source": "capture",
+      "captured": "20261213",
+      "width": 1920,
+      "height": 1076,
+      "duration_s": 25.8,
+      "bytes": 2011758,
+      "redacted": false,
+      "status": "active",
+      "path": "cleanwinvista/cleanwinvista-dock-tour-en-20261213.mp4",
+      "url": "https://raw.githubusercontent.com/ElChefZ/media-kit/main/cleanwinvista/cleanwinvista-dock-tour-en-20261213.mp4",
+      "alt": "CleanWinVista, a free open-source macOS-style floating dock for Windows 11. Screen recording of the glass dock on the desktop: hovering pinned apps and system meters, then opening the calendar from the clock.",
+      "buffer_asset_id": null
+    },
+    {
+      "id": "miniwin-tiling-workspaces-en-20261213",
+      "app": "MiniWin",
+      "repo": "https://github.com/ElChefZ/MiniWin",
+      "hashtag": "#MiniWin",
+      "type": "video",
+      "part": "tiling",
+      "tags": [
+        "video",
+        "tiling",
+        "workspaces",
+        "control-panel"
+      ],
+      "lang": "en",
+      "app_version": "0.24.0",
+      "source": "capture",
+      "captured": "20261213",
+      "width": 1920,
+      "height": 1076,
+      "duration_s": 28.0,
+      "bytes": 1457268,
+      "redacted": false,
+      "status": "active",
+      "path": "miniwin/miniwin-tiling-workspaces-en-20261213.mp4",
+      "url": "https://raw.githubusercontent.com/ElChefZ/media-kit/main/miniwin/miniwin-tiling-workspaces-en-20261213.mp4",
+      "alt": "MiniWin, a free open-source tiling window manager for Windows 10/11. Screen recording switching workspaces from the control panel and opening a second app, which MiniWin tiles side by side automatically.",
+      "buffer_asset_id": null
     }
   ]
 }
